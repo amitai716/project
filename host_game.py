@@ -217,7 +217,7 @@ class UltimateTTT_Host:
         for btn in self.gui.buttons[b]: btn.config(bg=color)
 
     def update_ui_state(self):
-        status = f"Turn: {self.my_symbol}" if self.my_turn else "Waiting..."
+        status = "Your turn" if self.my_turn else f"Turn: {self.my_symbol}"
         color = "blue" if self.my_turn and self.my_symbol == 'X' else "red" if self.my_turn else "gray"
         self.gui.status_label.config(text=status, fg=color)
         for b in range(9):
